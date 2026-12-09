@@ -1,20 +1,20 @@
 {
-  "name": "metatensor_torch",
-  "package": "metatensor-torch",
-  "version": "1.0.0",
-  "title": "مكتبة metatensor_torch — مكتبة metatensor_torch للغة APL للغة APL",
-  "description": "مكتبة metatensor_torch للغة APL. كلمات عربية للغة APL تلف حزمة metatensor_torch.",
-  "entry": "metatensor_torch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "metatensor-torch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "metatensor_torch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-metatensor_torch"
+ "name": "metatensor_torch",
+ "package": "metatensor-torch",
+ "version": "1.0.0",
+ "title": "مكتبة metatensor_torch للغة APL",
+ "description": "مكتبة metatensor_torch للغة APL. كلمات عربية للغة APL تلف حزمة metatensor_torch.",
+ "entry": "metatensor_torch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "metatensor-torch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "metatensor_torch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-metatensor_torch"
 }
