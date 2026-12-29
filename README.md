@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة metatensor_torch للغة APL
 
 مكتبة metatensor_torch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `metatensor_torch`.
